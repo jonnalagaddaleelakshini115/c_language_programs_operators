@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main()
+{
+  printf("\n");
+  printf("\n"); 
+  printf("*******************\n");
+   printf("\n");
+  printf("2+3*4=%d\n",2+3*4);
+  printf("\n");
+  printf("*******************\n");
+printf("\n");
+  printf("(2+3)*4=%d\n",(2+3)*4);
+   printf("\n");
+  printf("*******************\n");
+   printf("\n");
+  printf("100/10/2*5=%d\n",100/10/2*5);
+  printf("\n");
+   printf("*******************\n"); 
+ printf("\n");
+  return 0;  
+}
